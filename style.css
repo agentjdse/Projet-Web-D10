@@ -5,3 +5,36 @@
 body{
     background-color: #fbfbfe;
 }
+
+
+
+.container{
+    border: 2px solid #962f2f;
+    border-radius: 1vh;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    padding: 1vh;
+    gap: 5px;
+    margin: auto;
+}
+.image{
+    background-color: gray;
+    flex: 1;  
+    height: 300px;
+}
+.Incontainer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    width: 70%;
+    margin: auto;
+}
+.ressource{
+    background-color: red;
+    flex: 1 1 40vh;
+    height: 19vh;
+    border-radius: 1vh;
+}
