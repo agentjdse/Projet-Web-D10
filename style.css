@@ -3,7 +3,12 @@
 }
 
 body{
-    background-color: #F5F3F4;
+    background-color: #FBF5F3;
+}
+hr{
+    border: 3px solid #C1121F;
+    width: 60%;
+    border-radius: 2vh;
 }
 
 .maincontainer{
@@ -13,11 +18,11 @@ body{
 }
 .maincontainer h1{
     text-decoration: underline;
-    text-decoration-color: #BA181B;
+    text-decoration-color: #7B0828;
     text-decoration-thickness: 0.2rem;
 }
 .maincontainer h2{
-    border-left: 1vh solid #BA181B;
+    border-left: 1vh solid #7B0828;
     padding-left: 0.75rem;
 }
 
@@ -44,6 +49,7 @@ table {
 
 thead th {
     background-color: #D59AA1;
+
 }
 
 th,
