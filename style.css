@@ -143,3 +143,9 @@ td {
     height: 19vh;
     border-radius: 1vh;
 }
+.ressource1{
+    background-color: white;
+    flex: 1 1 40vh;
+    height: 19vh;
+    border-radius: 1vh;
+}
