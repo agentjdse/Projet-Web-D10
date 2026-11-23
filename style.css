@@ -109,7 +109,7 @@ td {
     background-color: gray;
     flex: 1;  
     height: 150px;
-    width: 10px;
+    width: 30px;
 }
 .Incontainer{
     display: flex;
@@ -149,6 +149,7 @@ td {
     gap: 5px;
     width: 85%;
     height: 150px;
+    margin: auto;
 }
 .ressource{
     background-color: red;
