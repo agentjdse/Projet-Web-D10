@@ -6,7 +6,7 @@ body{
     background-color: #FBF5F3;
 }
 hr{
-    border: 3px solid #C1121F;
+    border: 0.1rem solid #C1121F;
     width: 60%;
     border-radius: 2vh;
 }
