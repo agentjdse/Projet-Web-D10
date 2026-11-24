@@ -1,5 +1,6 @@
 *{
     font-family: Ubuntu;
+    border: 2px solid red;
 }
 
 body{
@@ -147,6 +148,10 @@ td {
     width: 85%;
     height: 150px;
 }
+.Incontainer5{
+    width: 40%;
+    height: 170px;
+}
 .ressource{
     background-color: red;
     flex: 1 1 40vh;
@@ -164,4 +169,17 @@ td {
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
+}
+.ressource3{
+    background-color: white;
+    flex: 1 1 40vh;
+    height: 39vh;
+    border-radius: 1vh;
+}
+
+.buttoncontact{
+    background-color: red;
+    height: 10vh;
+    width: 38vh;
+    color: white;
 }
