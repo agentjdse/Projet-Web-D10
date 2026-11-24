@@ -105,8 +105,16 @@ td {
     height: 150px;
     width: 10px;
 }
-.image2{
-    width: 400px;
+.image2 {
+    flex: 1;              
+    min-width: 0;         
+    height: 150px;        
+}
+.image2 img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
 }
 .Incontainer{
     display: flex;
@@ -129,7 +137,7 @@ td {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 5px;
-    width: 80%;
+    width: 85%;
     margin: auto;
 }
 .Incontainer3{
@@ -160,7 +168,7 @@ td {
     border-radius: 1vh;
 }
 .ressource2{
-    background-color: lightgray;
+    background-color: white;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
