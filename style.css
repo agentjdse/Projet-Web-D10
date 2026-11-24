@@ -173,26 +173,26 @@ td {
     border-radius: 1vh;
 }
 .ressource1{
-    border: 2px solid #E8588D;
+    border: 2px solid #C7D5E6;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
 }
 .ressource2{
-    border: 2px solid #E8588D;
+    border: 2px solid #C7D5E6;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
 }
 .ressource3{
-    border: 2px solid #E8588D;
+    border: 2px solid #C7D5E6;
     flex: 1 1 40vh;
     height: 39vh;
     border-radius: 1vh;
 }
 
 .buttoncontact{
-    background-color: #E8588D;
+    background-color: #C7D5E6;
     height: 10vh;
     width: 38vh;
     color: #1B2A3B;
