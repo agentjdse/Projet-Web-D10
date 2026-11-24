@@ -5,6 +5,7 @@
 body{
     background-color: #F6F8FB;
     color: #1B2A3B;
+    padding: 1vh;
 }
 hr{
     border: 0.1rem solid #E8588D;
@@ -70,8 +71,6 @@ td {
 }
 
 
-
-
 .container{
     padding: 0.3rem;
     border: 4px solid #1E3A5F;
@@ -99,6 +98,17 @@ td {
     flex-direction: row;
     padding: 1vh;
     gap: 5px;
+    margin: auto;
+}
+.contentImage{
+    display: flex;
+    padding: none;
+    flex-direction: row;
+}
+.contentImage img{
+    flex: 1;
+}
+.contentImage p {
     margin: auto;
 }
 .image{
@@ -197,6 +207,6 @@ td {
     width: 38vh;
     color: #1B2A3B;
 }
-a{
-    
+img{
+    max-width: 40vh;
 }
