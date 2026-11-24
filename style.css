@@ -106,10 +106,7 @@ td {
     width: 10px;
 }
 .image2{
-    background-color: gray;
-    flex: 1;  
-    height: 150px;
-    width: 30px;
+    width: 400px;
 }
 .Incontainer{
     display: flex;
@@ -143,14 +140,6 @@ td {
     width: 85%;
     margin: auto;
 }
-.Incontainer4{
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    width: 85%;
-    height: 150px;
-    margin: auto;
-}
 .ressource{
     background-color: red;
     flex: 1 1 40vh;
@@ -158,13 +147,7 @@ td {
     border-radius: 1vh;
 }
 .ressource1{
-    background-color: lightgray;
-    flex: 1 1 40vh;
-    height: 19vh;
-    border-radius: 1vh;
-}
-.ressource2{
-    background-color: lightgray;
+    background-color: white;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
