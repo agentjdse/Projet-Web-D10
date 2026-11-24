@@ -135,7 +135,6 @@ td {
 .Incontainer2{
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
     gap: 5px;
     width: 85%;
     margin: auto;
