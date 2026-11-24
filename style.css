@@ -149,10 +149,9 @@ td {
 .Incontainer4{
     display: flex;
     flex-direction: column;
-    gap: 5px;
     width: 85%;
-    max-height: 150px;
-
+    gap: 5px;
+    max-height: 200px;
 }
 .ressource{
     background-color: red;
