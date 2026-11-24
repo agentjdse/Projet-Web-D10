@@ -140,6 +140,13 @@ td {
     width: 85%;
     margin: auto;
 }
+.Incontainer4{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 85%;
+    height: 150px;
+}
 .ressource{
     background-color: red;
     flex: 1 1 40vh;
@@ -148,6 +155,12 @@ td {
 }
 .ressource1{
     background-color: white;
+    flex: 1 1 40vh;
+    height: 19vh;
+    border-radius: 1vh;
+}
+.ressource2{
+    background-color: lightgray;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
