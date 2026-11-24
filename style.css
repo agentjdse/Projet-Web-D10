@@ -211,3 +211,163 @@ td {
 img{
     max-width: 40vh;
 }
+
+header {
+    border: solid 3px #E8588D;
+    border-radius: 1vh;
+    width: 100%;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logos-universite {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logos img {
+    max-width: 180px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.logos .logo-but {
+    max-width: 150px;
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #003b70;
+    padding: 20px;
+    border-radius: 1vh;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f2c94c;
+}
+
+
+
+
+main {
+    min-height: 350px;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+main h1 {
+    color: #003b70;
+    margin-bottom: 20px;
+}
+
+main p {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+
+
+
+footer {
+    background-color: #003b70;
+    color: white;
+    padding: 35px 40px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-section {
+    width: 33.33%;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.footer-section li {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+.footer-section p {
+    margin-bottom: 10px;
+}
+
+
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid white;
+    margin-top: 30px;
+    padding: 18px;
+}
+
+
+
+
+@media screen and (max-width: 700px) {
+
+    .logos {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logos-universite {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+}
