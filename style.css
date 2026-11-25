@@ -365,6 +365,11 @@ footer {
     }
     .content img{
     margin: auto;
-}
+
+    }
+    textarea{
+        margin: auto;
+    }
+
 
 }
