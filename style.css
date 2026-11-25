@@ -208,8 +208,16 @@ td {
     background-color: #E8588D;
     height: 10vh;
     width: 38vh;
-    color: #1B2A3B;
+    color: #F6F8FB;
     margin-top: 2vh;
+    border-radius: 1vh;
+    border: none;
+    &:hover{
+        background-color: #3A6EA5;
+    }
+    &:active{
+        transform: translateY(2px);
+    }
 }
 img{
     max-width: 40vh;
