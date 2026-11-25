@@ -365,6 +365,7 @@ footer {
     }
     .content img{
     margin: auto;
-}
-
+    width: 100%;
+    }
+    
 }
