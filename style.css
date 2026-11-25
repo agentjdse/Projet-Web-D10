@@ -30,7 +30,6 @@ hr{
     border-left: 1vh solid #E8588D;
     padding-left: 0.75rem;
 }
-
 .contentcolonne{
     display: flex;
     flex-direction: column ;
@@ -105,8 +104,12 @@ td {
     padding: none;
     flex-direction: row;
 }
+a{
+    margin: auto;
+}
 .contentImage img{
     flex: 1;
+    width: 30vh;
 }
 .contentImage p {
     margin: auto;
