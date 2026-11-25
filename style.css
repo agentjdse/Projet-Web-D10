@@ -31,7 +31,7 @@ hr{
     padding-left: 0.75rem;
 }
 img{
-    max-width: 20vh;
+    max-width: 40vh;
 }
 .contentcolonne{
     display: flex;
@@ -108,13 +108,19 @@ td {
     padding: none;
     flex-direction: row;
 }
+<<<<<<< HEAD
 
 .contentImage .content{
     overflow-wrap: anywhere;
     min-width: 0;
+=======
+a{
+    margin: auto;
+>>>>>>> 668283ed52595305c87cb6e4c067a208ee097957
 }
 .contentImage img{
     flex: 1;
+    width: 30vh;
 }
 .contentImage .content p {
     margin: auto;
