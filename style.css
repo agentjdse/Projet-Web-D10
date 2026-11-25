@@ -30,9 +30,7 @@ hr{
     border-left: 1vh solid #E8588D;
     padding-left: 0.75rem;
 }
-img{
-    max-width: 20vh;
-}
+
 .contentcolonne{
     display: flex;
     flex-direction: column ;
@@ -234,7 +232,10 @@ img{
     margin: auto;
 
     }
-    
+    .inputcontact {
+        width: 90%;
+        align-self: center;
+    }
 }
 
 header{
