@@ -33,6 +33,7 @@ hr{
 .contentcolonne{
     display: flex;
     flex-direction: column ;
+    overflow-wrap: anywhere;
 }
 .tableau {
     display: flex;
@@ -104,15 +105,23 @@ td {
     padding: none;
     flex-direction: row;
 }
+<<<<<<< HEAD
+
+.contentImage .content{
+    overflow-wrap: anywhere;
+    min-width: 0;
+=======
 a{
     margin: auto;
+>>>>>>> 668283ed52595305c87cb6e4c067a208ee097957
 }
 .contentImage img{
     flex: 1;
     width: 30vh;
 }
-.contentImage p {
+.contentImage .content p {
     margin: auto;
+    max-width: 100%;
 }
 .image{
     background-color: #E1ECF7;
@@ -233,22 +242,50 @@ img{
     }
     .content img{
     margin: auto;
-
     }
+<<<<<<< HEAD
     .inputcontact {
         width: 90%;
         align-self: center;
+=======
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    header .container .content{
+        margin: auto;
+    } 
+    .contentImage{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width: 381px){
+    nav{
+        flex-direction: column;
+    }
+    nav a {
+        max-width: 50%;
+    }
+    img{
+        max-width: 30vh;
+>>>>>>> a322ae4864f4e986615edb901676a82cc2d7a44b
     }
 }
 
 header{
     border: 3px solid #1E3A5F;
+    border-radius: 1vh;
 }
 header .container{
-    justify-content: space-between;
-    display: flex;
     border: none;
 
+}
+header .container .content {
+    justify-content: space-between;
+    align-items: center;
+}
+header .content{
+    margin-left: 0;
 }
 .ImgHeader{
     background-color: gray;
@@ -276,12 +313,12 @@ nav{
     border-radius: 1vh;
     &:hover{
         background-color: #3A6EA5;
-        color: #E1ECF7;
+        color: #da91ac;
     }
     &:active{
         transform: translateY(0.3rem);
         background-color: #3A6EA5;
-        color: #E1ECF7;
+        color: #da91ac;
     }
 
 }
