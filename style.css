@@ -34,10 +34,11 @@ hr{
     display: flex;
     flex-direction: column ;
 }
-.tableau{
+.tableau {
     display: flex;
     flex-direction: row;
-    gap: 1vh;
+    gap: 1rem;
+    min-width: 0;
 }
 .tableau table{
     margin-top: 0;
@@ -47,8 +48,7 @@ span{
 }
 table {
     border-collapse: collapse;
-    width: 100vh;
-    margin: auto;
+    width: 100%;
     background-color: #FFFFFF;
 }
 
@@ -63,11 +63,10 @@ tbody th {
 
 th,
 td {
-    padding: 0.3em 0.6em;
+    padding: 0.2em 0.4em;
+    font-size: 0.8rem;
     border: 2px solid #C7D5E6;
     text-align: center;
-    white-space: nowrap;
-    font-size: 0.9rem;
 }
 
 
@@ -92,6 +91,9 @@ td {
     padding: 1vh;
     gap: 5px;
     margin: auto;
+}
+.content img{
+    width: 40%;
 }
 .content1{
     display: flex;
@@ -140,6 +142,7 @@ td {
     gap: 5px;
     width: 67%;
     margin: auto;
+    flex: 1;
 }
 .Incontainer1{
     display: flex;
@@ -346,28 +349,14 @@ footer {
 
 
 @media screen and (max-width: 700px) {
-
-    .logos {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .logos-universite {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .footer-container {
+    .tableau{
         flex-direction: column;
     }
-
-    .footer-section {
-        width: 100%;
+    .content{
+        flex-direction: column;
     }
+    .content img{
+    margin: auto;
+}
 
 }
