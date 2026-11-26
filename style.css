@@ -225,7 +225,7 @@ td {
     }
 }
 img{
-    max-width: 50vh;
+    max-width: 60vh;
 }
 
 @media screen and (max-width: 700px) {
@@ -245,6 +245,13 @@ img{
 
     .information {
     width: 100%;
+    }
+    header .container .content {
+    align-items: center;
+    margin: 0 auto;
+}
+    img{
+        max-width: 35vh;
     }
 }
 
