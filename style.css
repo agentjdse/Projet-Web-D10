@@ -316,10 +316,10 @@ a{}
 }
 
 .adresse {
-    flex: 1;
-    padding: 10px;
+    flex: 4;
+    padding: 8px;
 }
 
 .carte {
-    flex: 1;
+    flex: 6;
 }
