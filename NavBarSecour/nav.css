@@ -1,0 +1,51 @@
+
+header{
+    border: 3px solid #1E3A5F;
+    border-radius: 1vh;
+}
+header .container{
+    border: none;
+
+}
+header .container .content {
+    justify-content: space-between;
+    align-items: center;
+}
+header .content{
+    margin-left: 0;
+}
+.ImgHeader{
+    background-color: gray;
+    width: 30vh;
+    height: 20vh;
+    margin: auto 0 ;
+}
+nav{
+    max-width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    padding: 1vh;
+}
+.navBtn{
+    padding: 3vh;
+    text-decoration: none;
+    color: #1B2A3B;
+    width: 100%;
+    text-align: center;
+    border: 2px solid #3A6EA5;
+    margin: auto;
+    height: auto;
+    border-radius: 1vh;
+    &:hover{
+        background-color: #3A6EA5;
+        color: #da91ac;
+    }
+    &:active{
+        transform: translateY(0.3rem);
+        background-color: #3A6EA5;
+        color: #da91ac;
+    }
+
+}
