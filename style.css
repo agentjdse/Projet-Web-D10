@@ -9,7 +9,7 @@ body{
     padding: 1vh;
 }
 hr{
-    border: 0.1rem solid #E8588D;
+    border: 0.1rem solid #FF2020;
     width: 60%;
     border-radius: 2vh;
 }
@@ -22,12 +22,12 @@ hr{
 .maincontainer h1{
     color: #1E3A5F;
     text-decoration: underline;
-    text-decoration-color: #E8588D;
+    text-decoration-color: #FF2020;
     text-decoration-thickness: 0.2rem;
 }
 .maincontainer h2{
     color: #1E3A5F;
-    border-left: 1vh solid #E8588D;
+    border-left: 1vh solid #FF2020;
     padding-left: 0.75rem;
 }
 .contentcolonne{
@@ -77,12 +77,12 @@ td {
     border-radius: 1vh;
 }
 .container1{
-    border: 2px solid #E8588D;
+    border: 2px solid #FF2020;
     border-radius: 1vh;
     margin: 30px 10px 1px 10px;
 }
 .container2{
-    border: 2px solid #E8588D;
+    border: 2px solid #FF2020;
     border-radius: 1vh;
     margin: 10px 10px 180px 10px;
 }
@@ -118,6 +118,47 @@ td {
     margin: auto;
     max-width: 100%;
 }
+.imageText img{
+    align-self: stretch;
+    width: 100%;
+    max-width: none;     
+    object-fit: contain;  
+    background-color: #E1ECF7;
+    border-radius: 1vh;
+    
+}
+.imageText{
+    width: 22%;
+    text-align: center;
+    position: relative;
+    min-width: 0;
+    & p{
+        position: absolute;
+        color: #1B2A3B;
+        inset: 0;           
+        margin: 0;
+        display: flex;
+        align-items: center;    
+        justify-content: center; 
+        font-size: 3vh;
+        opacity: 0;
+        
+    }
+    &:hover{
+        p{
+            opacity: 1;
+        }
+        img{
+            opacity: 0.1;
+        }
+    }
+} 
+.imageText a{
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
 .image{
     background-color: #E1ECF7;
     flex: 1;
@@ -146,7 +187,8 @@ td {
     flex-wrap: wrap;
     gap: 5px;
     width: 67%;
-    margin: auto;
+    margin: 0;
+    align-items: stretch;
     flex: 1;
 }
 .Incontainer1{
@@ -186,31 +228,63 @@ td {
 .ressource{
     background-color: #3A6EA5;
     color: #FFFFFF;
-    flex: 1 1 40vh;
-    height: 19vh;
+    flex: 1 1 calc(33% - 5px);
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    min-height: 15vh;
     border-radius: 1vh;
+    overflow-wrap: anywhere;
 }
+.ressource p{
+    margin: 0;
+}
+.ressource strong{
+    display: block;
+}
+.c1{
+    background-color: #B80905;
+}
+.c2{
+    background-color: #ED8C51;
+    color: #1B2A3B;
+}
+.c3{
+    background-color: #EFBA11;
+    color: #1B2A3B;
+}
+.c4{
+    background-color: #8CC850;
+    color: #1B2A3B;
+}
+.c5{
+    background-color: #0A215E;
+}
+.c6{
+    background-color: #0F0F0F;
+}
+
 .ressource1{
-    border: 2px solid #E8588D;
+    border: 2px solid #FF2020;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
 }
 .ressource2{
-    border: 2px solid #E8588D;
+    border: 2px solid #FF2020;
     flex: 1 1 40vh;
     height: 19vh;
     border-radius: 1vh;
 }
 .ressource3{
-    border: 2px solid #E8588D;
+    border: 2px solid #FF2020;
     flex: 1 1 40vh;
     height: 39vh;
     border-radius: 1vh;
 }
 
 .buttoncontact{
-    background-color: #E8588D;
+    background-color: #FF2020;
     height: 10vh;
     width: 38vh;
     color: #F6F8FB;
@@ -237,7 +311,17 @@ img{
         flex-direction: column;
     }
     .content img{
-    margin: auto;
+        margin: auto;
+    }
+    .imageText{
+        margin: auto;
+        width: 60%;
+    }
+    .Incontainer{
+        width: 100%;
+    }
+    .ressource{
+        flex: 1 1 100%;
     }
     .inputcontact {
         width: 90%;
