@@ -330,6 +330,7 @@ img{
 
     .information {
     width: 100%;
+    flex-direction: column;
     }
     header .container .content {
     align-items: center;
@@ -342,6 +343,11 @@ img{
         flex-direction: column;
         align-items: center;
     }
+    .content-contact {
+        flex-direction: column;
+        align-items: center;
+    }
+    
 }
 
 a{}
