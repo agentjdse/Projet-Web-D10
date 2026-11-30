@@ -1,4 +1,6 @@
-
+*{
+    transition: all 0.3s;
+}
 header{
     border: 3px solid #1E3A5F;
     border-radius: 1vh;
@@ -48,4 +50,30 @@ nav{
         color: #da91ac;
     }
 
+}
+
+body{
+    background-color: #F6F8FB;
+    color: #1B2A3B;
+    padding: 1vh;
+}
+
+.maincontainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.container{
+    padding: 0.3rem;
+    border: 4px solid #1E3A5F;
+    border-radius: 1vh;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    padding: 1vh;
+    gap: 5px;
+    margin: auto;
 }
