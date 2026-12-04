@@ -39,7 +39,7 @@ hr{
     display: flex;
     flex-direction: row;
     gap: 1rem;
-    min-width: 0;
+
 }
 .tableau table{
     margin-top: 0;
@@ -108,7 +108,7 @@ td {
 
 .contentImage .content{
     overflow-wrap: anywhere;
-    min-width: 0;
+
 }
 .contentImage img{
     flex: 1;
@@ -131,7 +131,7 @@ td {
     width: 22%;
     text-align: center;
     position: relative;
-    min-width: 0;
+
     & p{
         position: absolute;
         color: #1B2A3B;
@@ -153,12 +153,6 @@ td {
         }
     }
 } 
-.imageText a{
-    display: block;
-    height: 100%;
-    color: inherit;
-    text-decoration: none;
-}
 .image{
     background-color: #E1ECF7;
     flex: 1;
@@ -172,7 +166,7 @@ td {
 }
 .image2 {
     flex: 1;
-    min-width: 0;
+
     height: 150px;
 }
 .image2 img {
@@ -226,10 +220,8 @@ td {
     height: 170px;
 }
 .ressource{
-    background-color: #3A6EA5;
     color: #FFFFFF;
     flex: 1 1 calc(33% - 5px);
-    min-width: 0;
     box-sizing: border-box;
     padding: 0.5rem;
     min-height: 15vh;
@@ -409,9 +401,6 @@ footer {
     margin-top: 30px;
     padding: 18px;
 }
-
-/* ===== Responsive ===== */
-
 @media screen and (max-width: 700px) {
     .tableau{
         flex-direction: column;
